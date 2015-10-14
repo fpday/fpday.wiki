@@ -4,3 +4,4 @@
 * [USI](http://www.usievents.com/en): organisé par Octo, Paris, juin
 * [BreizhCamp](http://www.breizhcamp.org/): Rennes, Mars, généralist
 * [MixIT](http://www.mix-it.fr/): Lyon, avril, généraliste et pas que techno
+* [OSDC.fr](http://osdc.fr/): Paris, 2eme trimestre, généraliste
