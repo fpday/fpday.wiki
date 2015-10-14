@@ -1,0 +1,6 @@
+* [Devoxx](http://www.devoxx.fr/category/devoxx-france-2016/): la plus grosse en France, à Paris en avril, généraliste
+* [dotScale](http://www.dotscale.io/): Paris, juin, systèmes répartis
+* [Scala.IO](http://scala.io/): Paris, octobre, annulée en 2015, Scala
+* [USI](http://www.usievents.com/en): organisé par Octo, Paris, juin
+* [BreizhCamp](http://www.breizhcamp.org/): Rennes, Mars, généralist
+* [MixIT](http://www.mix-it.fr/): Lyon, avril, généraliste et pas que techno
