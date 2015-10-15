@@ -7,3 +7,4 @@
 * [OSDC.fr](http://osdc.fr/): Paris, 2eme trimestre, généraliste
 * [NCrafts](http://ncrafts.io/): Paris, mai, tech & craftsmanship
 * [SoftShake](http://soft-shake.ch/2015/en/): Genève, octobre, généraliste
+* [SoCraTes](https://socrates-fr.github.io/): édition francophone
