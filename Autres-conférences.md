@@ -5,3 +5,4 @@
 * [BreizhCamp](http://www.breizhcamp.org/): Rennes, Mars, généralist
 * [MixIT](http://www.mix-it.fr/): Lyon, avril, généraliste et pas que techno
 * [OSDC.fr](http://osdc.fr/): Paris, 2eme trimestre, généraliste
+* [NCrafts](http://ncrafts.io/): Paris, mai, tech & craftsmanship
