@@ -6,3 +6,4 @@
 * [MixIT](http://www.mix-it.fr/): Lyon, avril, généraliste et pas que techno
 * [OSDC.fr](http://osdc.fr/): Paris, 2eme trimestre, généraliste
 * [NCrafts](http://ncrafts.io/): Paris, mai, tech & craftsmanship
+* [SoftShake](http://soft-shake.ch/2015/en/): Genève, octobre, généraliste
