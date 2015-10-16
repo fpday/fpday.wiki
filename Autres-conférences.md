@@ -8,3 +8,4 @@
 * [NCrafts](http://ncrafts.io/): Paris, mai, tech & craftsmanship
 * [SoftShake](http://soft-shake.ch/2015/en/): Genève, octobre, généraliste
 * [SoCraTes](https://socrates-fr.github.io/): édition francophone
+* [BDX.io](http://www.bdx.io/): Bordeaux, généralist, octobre
