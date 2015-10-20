@@ -2,7 +2,7 @@
 * [dotScale](http://www.dotscale.io/): Paris, juin, systèmes répartis
 * [Scala.IO](http://scala.io/): Paris, octobre, annulée en 2015, Scala
 * [USI](http://www.usievents.com/en): organisé par Octo, Paris, juin
-* [BreizhCamp](http://www.breizhcamp.org/): Rennes, Mars, généralist
+* [BreizhCamp](http://www.breizhcamp.org/): Rennes, 23-25 mars, généralist
 * [MixIT](http://www.mix-it.fr/): Lyon, avril, généraliste et pas que techno
 * [OSDC.fr](http://osdc.fr/): Paris, 2eme trimestre, généraliste
 * [NCrafts](http://ncrafts.io/): Paris, mai, tech & craftsmanship
