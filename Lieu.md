@@ -1,0 +1,1 @@
+Pour un séminaire en résidentiel, un hôtel à La Baule: http://www.st-christophe.com/seminaire-activites.html
