@@ -4,3 +4,5 @@ Welcome to the fpday wiki!
 * [[Transport]]
 * [[Lieu]]
 * [[Todo]]
+
+* [[Nantes-2016]]
