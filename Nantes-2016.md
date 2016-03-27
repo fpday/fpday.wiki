@@ -67,3 +67,8 @@
  - certains profils n'ont pas envie d'apprendre Scala
  - l'entreprise laisse-t-elle aux gens le temps d'apprendre
  - a priori oui -> gestion de priorités à négocier dans la R&D
+
+
+## Reducers et Transducers
+
+- implémentation en Haskell: http://stackoverflow.com/questions/26653829/how-is-a-transducer-different-from-a-partially-applied-function
