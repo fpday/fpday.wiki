@@ -15,7 +15,7 @@ Quelques chiffres...
 
 ## Budget
 
-- Dépenses:
+- Dépenses ([justificatifs](https://github.com/fpday/fpday/blob/master/images/2016-03-fpday.pdf):
     - apéro: 107.70
     - petit-déjeuner: 47.05
     - repas: 181.17
