@@ -7,7 +7,7 @@ Quelques chiffres...
 
 ## Planning Final
 
-[[https://github.com/fpday/fpday/blob/master/images/programme.png|alt=Programme]]
+[[https://github.com/fpday/fpday/blob/master/images/programme.jpg|alt=Programme]]
 
 ## Budget
 
