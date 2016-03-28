@@ -7,4 +7,4 @@
 
 # Conférences
 
-* [[Nantes-2016/Home]]
+* [[Nantes-2016]]
