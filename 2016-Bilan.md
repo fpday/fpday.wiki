@@ -3,7 +3,11 @@
 Quelques chiffres...
 
 - Inscrits: 24
-- Participants: 23
+- Participants: 23, dont
+    - Paris: 6
+    - Rennes: 1
+    - Tours: 3
+    - Bordeaux: 1
 
 ## Planning Final
 
