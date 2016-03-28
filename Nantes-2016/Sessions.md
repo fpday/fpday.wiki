@@ -71,4 +71,6 @@
 
 ## Reducers et Transducers
 
+- La présentation par @lilobase à [PyConf](https://medium.com/software-craftsman/des-boucles-aux-transducers-pyconfr-2015-d9cd1849b429#.5s6tpjlp4)
 - implémentation en Haskell: http://stackoverflow.com/questions/26653829/how-is-a-transducer-different-from-a-partially-applied-function
+
